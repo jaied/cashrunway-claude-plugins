@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "cashrunway": {
+      "command": "npx",
+      "args": ["-y", "@cashrunway/mcp"],
+      "env": {
+        "CASHRUNWAY_API_KEY": "${CASHRUNWAY_API_KEY}"
+      }
+    }
+  }
+}
