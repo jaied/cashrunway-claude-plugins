@@ -1,8 +1,8 @@
 # CashRunway plugin for Claude
 
 Connect Claude to your CashRunway account so you can ask about cash, runway,
-forecast, invoices, bills, credit notes, purchase orders and account balances in
-plain English.
+forecast, invoices, bills, credit notes, purchase orders, quotes and account
+balances in plain English.
 
 The plugin is thin packaging: it registers the published
 [`@cashrunway/mcp`](https://www.npmjs.com/package/@cashrunway/mcp) server, which
@@ -43,8 +43,8 @@ request, so the plugin never needs permission logic of its own.
 
 Available scopes: `READ_BANK`, `READ_FORECAST`, `READ_PIPELINE`, `READ_INVOICES`,
 `READ_CONTACTS`, `READ_SUMMARY`, `READ_SENSITIVE`, `READ_ACCOUNTS`,
-`READ_PURCHASE_ORDERS`. The last three are off by default and must be granted
-deliberately.
+`READ_PURCHASE_ORDERS`, `READ_QUOTES`. The last four are off by default and must
+be granted deliberately.
 
 ---
 
@@ -128,7 +128,7 @@ This does not persist across reboots unless you wire it into a launch agent.
 
 ## What Claude can do once connected
 
-Twenty-two read-only tools. Nothing writes back to CashRunway or Xero.
+Twenty-four read-only tools. Nothing writes back to CashRunway or Xero.
 
 **Start here**
 
@@ -156,6 +156,8 @@ Twenty-two read-only tools. Nothing writes back to CashRunway or Xero.
 | `cashrunway_get_credit_note` | One credit note by GUID or `CN-####`, with line items and allocations. |
 | `cashrunway_list_purchase_orders` | Purchase orders raised against suppliers. *Requires `READ_PURCHASE_ORDERS`.* |
 | `cashrunway_get_purchase_order` | One PO by GUID or `PO-####`, with line items. *Requires `READ_PURCHASE_ORDERS`.* |
+| `cashrunway_list_quotes` | Sales quotes, filterable by status, customer, issue date and expiry date; opt-in totals. Deleted quotes are left out unless you ask for them. *Requires `READ_QUOTES`.* |
+| `cashrunway_get_quote` | One quote by GUID or `QU-####`, with terms and line items. *Requires `READ_QUOTES`.* |
 
 **Customers, suppliers and revenue**
 
@@ -178,6 +180,7 @@ Twenty-two read-only tools. Nothing writes back to CashRunway or Xero.
 | `cashrunway_get_daily_brief` | The latest daily brief for a specific client org. |
 
 Try: *"What's my cash position?"*, *"Show me the 13-week forecast"*,
+*"Which quotes are still open and expire this month?"*,
 *"Which customers owe me the most right now?"*, *"How much have I spent with my
 top five suppliers this financial year?"*
 
@@ -202,7 +205,8 @@ keys.
 
 **403 `insufficient_scope`.** The key is valid but lacks the scope that endpoint
 needs. The error payload names it in a `required` field — for example
-`READ_PURCHASE_ORDERS` for the purchase-order tools. Mint a new key with that
+`READ_PURCHASE_ORDERS` for the purchase-order tools or `READ_QUOTES` for the
+quote tools. Mint a new key with that
 scope ticked; if you cannot tick it, your member scope ceiling does not include
 it and an admin must grant it on the Team page.
 

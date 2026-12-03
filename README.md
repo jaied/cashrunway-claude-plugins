@@ -5,8 +5,8 @@ The official Claude plugin marketplace for [CashRunway](https://cashrunway.ai).
 This repo is both the marketplace and the home of the single plugin it ships:
 **`cashrunway`**, which connects Claude Code and Claude Desktop (including
 Cowork) to your CashRunway account so you can ask about cash position, runway,
-forecast, invoices, bills, credit notes, purchase orders and account balances in
-plain English.
+forecast, invoices, bills, credit notes, purchase orders, quotes and account
+balances in plain English.
 
 ## Install
 

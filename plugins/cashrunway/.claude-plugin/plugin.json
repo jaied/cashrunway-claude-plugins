@@ -1,7 +1,7 @@
 {
   "name": "cashrunway",
-  "description": "Connect Claude to CashRunway — ask about cash position, runway, forecast, invoices, bills, credit notes, purchase orders and account balances.",
-  "version": "1.0.0",
+  "description": "Connect Claude to CashRunway — ask about cash position, runway, forecast, invoices, bills, credit notes, purchase orders, quotes and account balances.",
+  "version": "1.1.0",
   "author": { "name": "CashRunway", "url": "https://cashrunway.ai" },
   "homepage": "https://cashrunway.ai/download",
   "keywords": ["cashrunway", "finance", "cashflow", "xero", "mcp"]

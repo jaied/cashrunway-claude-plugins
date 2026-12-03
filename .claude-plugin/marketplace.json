@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "cashrunway",
-      "description": "Connect Claude to CashRunway — cash position, forecast, invoices, bills, purchase orders and more via the CashRunway agent API.",
+      "description": "Connect Claude to CashRunway — cash position, forecast, invoices, bills, purchase orders, quotes and more via the CashRunway agent API.",
       "category": "productivity",
       "source": "./plugins/cashrunway",
       "homepage": "https://cashrunway.ai/download"
