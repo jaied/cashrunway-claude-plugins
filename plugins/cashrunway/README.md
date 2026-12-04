@@ -156,8 +156,8 @@ Twenty-four read-only tools. Nothing writes back to CashRunway or Xero.
 | `cashrunway_get_credit_note` | One credit note by GUID or `CN-####`, with line items and allocations. |
 | `cashrunway_list_purchase_orders` | Purchase orders raised against suppliers. *Requires `READ_PURCHASE_ORDERS`.* |
 | `cashrunway_get_purchase_order` | One PO by GUID or `PO-####`, with line items. *Requires `READ_PURCHASE_ORDERS`.* |
-| `cashrunway_list_quotes` | Sales quotes, filterable by status, customer, issue date and expiry date; opt-in totals. Deleted quotes are left out unless you ask for them. *Requires `READ_QUOTES`.* |
-| `cashrunway_get_quote` | One quote by GUID or `QU-####`, with terms and line items. *Requires `READ_QUOTES`.* |
+| `cashrunway_list_quotes` | Sales quotes, filterable by status, customer, creator, issue date and expiry date; opt-in totals. Each quote shows who created it, who last edited it and who last sent it in Xero. Deleted quotes are left out unless you ask for them. *Requires `READ_QUOTES`.* |
+| `cashrunway_get_quote` | One quote by GUID or `QU-####`, with terms, line items and who created, last edited and last sent it. *Requires `READ_QUOTES`.* |
 
 **Customers, suppliers and revenue**
 
