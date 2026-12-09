@@ -150,7 +150,7 @@ Twenty-four read-only tools. Nothing writes back to CashRunway or Xero.
 
 | Tool | What it answers |
 | --- | --- |
-| `cashrunway_list_invoices` | AR invoices, filterable by status, contact and date; opt-in totals. |
+| `cashrunway_list_invoices` | AR invoices, filterable by status, contact, date and changed since; opt-in totals. |
 | `cashrunway_list_bills` | AP bills, same filters and totals. |
 | `cashrunway_list_credit_notes` | Outstanding AR credit notes. |
 | `cashrunway_get_credit_note` | One credit note by GUID or `CN-####`, with line items and allocations. |
